@@ -1,0 +1,14 @@
+C:\Users\Mariv\source\repos\Emfuleni Municipal App\bin\Debug\net8.0\Emfuleni Municipal App.exe
+C:\Users\Mariv\source\repos\Emfuleni Municipal App\bin\Debug\net8.0\Emfuleni Municipal App.deps.json
+C:\Users\Mariv\source\repos\Emfuleni Municipal App\bin\Debug\net8.0\Emfuleni Municipal App.runtimeconfig.json
+C:\Users\Mariv\source\repos\Emfuleni Municipal App\bin\Debug\net8.0\Emfuleni Municipal App.dll
+C:\Users\Mariv\source\repos\Emfuleni Municipal App\bin\Debug\net8.0\Emfuleni Municipal App.pdb
+C:\Users\Mariv\source\repos\Emfuleni Municipal App\obj\Debug\net8.0\Emfuleni Municipal App.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Mariv\source\repos\Emfuleni Municipal App\obj\Debug\net8.0\Emfuleni Municipal App.AssemblyInfoInputs.cache
+C:\Users\Mariv\source\repos\Emfuleni Municipal App\obj\Debug\net8.0\Emfuleni Municipal App.AssemblyInfo.cs
+C:\Users\Mariv\source\repos\Emfuleni Municipal App\obj\Debug\net8.0\Emfuleni Municipal App.csproj.CoreCompileInputs.cache
+C:\Users\Mariv\source\repos\Emfuleni Municipal App\obj\Debug\net8.0\Emfuleni Municipal App.dll
+C:\Users\Mariv\source\repos\Emfuleni Municipal App\obj\Debug\net8.0\refint\Emfuleni Municipal App.dll
+C:\Users\Mariv\source\repos\Emfuleni Municipal App\obj\Debug\net8.0\Emfuleni Municipal App.pdb
+C:\Users\Mariv\source\repos\Emfuleni Municipal App\obj\Debug\net8.0\Emfuleni Municipal App.genruntimeconfig.cache
+C:\Users\Mariv\source\repos\Emfuleni Municipal App\obj\Debug\net8.0\ref\Emfuleni Municipal App.dll
